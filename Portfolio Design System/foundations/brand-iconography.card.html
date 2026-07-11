@@ -1,0 +1,21 @@
+<!-- @dsCard group="Brand" viewport="700x170" name="Iconography" subtitle="Solid single-colour glyphs, 24px in a 40px target — grey-500 → black on hover" -->
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+ html,body{margin:0}
+ body{font-family:var(--font-sans);padding:26px 30px;background:#fff;color:var(--black)}
+ .row{display:flex;gap:18px;align-items:center}
+ .btn{width:40px;height:40px;border-radius:4px;display:flex;align-items:center;justify-content:center}
+ .ic{width:24px;height:24px;background:var(--grey-500);-webkit-mask:url(../assets/icons/facebook.svg) center/contain no-repeat;mask:url(../assets/icons/facebook.svg) center/contain no-repeat}
+ .ic.k{background:var(--black)}
+ .ic.m{background:var(--lava-magenta)}
+ .ic.t{background:var(--lava-teal)}
+ .note{font-size:11px;color:var(--grey-500);margin-top:18px;max-width:520px;line-height:1.5}
+</style></head><body>
+ <div class="row">
+  <div class="btn"><span class="ic"></span></div>
+  <div class="btn"><span class="ic k"></span></div>
+  <div class="btn"><span class="ic m"></span></div>
+  <div class="btn"><span class="ic t"></span></div>
+ </div>
+ <div class="note">Filled, single-colour glyphs recoloured via <code>currentColor</code>. The source only ships one brand glyph (Facebook); add matching social marks from a like-weighted set as needed.</div>
+</body></html>

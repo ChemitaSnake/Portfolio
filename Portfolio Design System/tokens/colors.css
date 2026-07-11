@@ -1,0 +1,54 @@
+/* ============================================================
+   COLORS — Portfolio Design System
+   Base neutrals are transcribed verbatim from the Figma file
+   (a quiet black / grey / off-white portfolio). The vivid
+   "lava" palette is an additive brand layer used for the
+   crystal-glass + lava-lamp motifs — never for body text.
+   ============================================================ */
+
+:root {
+  /* ---- Neutrals (from source .fig) ---- */
+  --black:        rgb(0,0,0);          /* primary text, primary button */
+  --ink-900:      rgba(0,0,0,0.9);     /* secondary-button label */
+  --ink-750:      rgba(0,0,0,0.75);    /* hero subtitle */
+  --ink-600:      rgb(69,69,69);       /* icon fills */
+  --grey-500:     rgb(130,130,130);    /* muted / secondary text */
+  --line-300:     rgb(224,224,224);    /* input border */
+  --line-200:     rgb(230,230,230);    /* divider, secondary button bg */
+  --surface-100:  rgb(247,247,247);    /* subtle fill / image placeholder */
+  --white:        rgb(255,255,255);
+
+  /* ---- Lava palette (additive brand accents) ---- */
+  --lava-magenta: #F50272;
+  --lava-violet:  #1E0256;
+  --lava-teal:    #31C1AF;
+  --lava-green:   #7AEC8E;
+  --lava-sand:    #BEB7A4;
+
+  /* ---- Semantic aliases ---- */
+  --text-primary:    var(--black);
+  --text-secondary:  var(--grey-500);
+  --text-muted:      var(--grey-500);
+  --text-subtle:     var(--ink-750);
+  --text-on-dark:    var(--white);
+  --text-accent:     var(--lava-magenta);
+
+  --surface-page:    var(--white);
+  --surface-subtle:  var(--surface-100);
+  --surface-card:    var(--white);
+  --surface-invert:  var(--black);
+
+  --border-default:  var(--line-300);
+  --border-muted:    var(--line-200);
+
+  --accent:          var(--lava-magenta);
+  --accent-2:        var(--lava-teal);
+  --accent-3:        var(--lava-green);
+  --accent-deep:     var(--lava-violet);
+
+  /* control fills */
+  --btn-primary-bg:      var(--black);
+  --btn-primary-text:    var(--white);
+  --btn-secondary-bg:    var(--line-200);
+  --btn-secondary-text:  var(--ink-900);
+}

@@ -1,0 +1,20 @@
+/* ============================================================
+   FONTS — Portfolio Design System
+   Inter  → body + UI (the file's working typeface)
+   Eternalo → display / brand accent (uploaded custom face)
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&display=swap');
+
+@font-face {
+  font-family: 'Eternalo';
+  src: url('../assets/fonts/Eternalo.ttf') format('truetype');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Eternalo', 'Inter', sans-serif;
+}

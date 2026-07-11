@@ -1,0 +1,11 @@
+<!-- @dsCard group="Colors" viewport="700x230" name="Lava gradient" subtitle="The lava-lamp gradient blend used behind glass surfaces" -->
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+ html,body{margin:0}
+ body{font-family:var(--font-sans);padding:20px 24px;background:#fff}
+ .lava{height:170px;border-radius:12px;background:var(--lava-violet);position:relative;overflow:hidden}
+ .lava::before{content:"";position:absolute;inset:0;background:var(--lava-grad);filter:blur(10px)}
+ .cap{position:absolute;left:16px;bottom:14px;color:#fff;font-weight:600;font-size:13px;z-index:1;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+</style></head><body>
+<div class="lava"><span class="cap">--lava-grad · magenta + teal + green + violet</span></div>
+</body></html>

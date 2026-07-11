@@ -1,0 +1,41 @@
+/* ============================================================
+   TYPOGRAPHY — Portfolio Design System
+   Scale transcribed verbatim from the Figma file. Inter across
+   the board; Eternalo is available as a display accent.
+   line-height and letter-spacing are exact source values.
+   ============================================================ */
+
+:root {
+  /* font sizes (px, as authored in the file) */
+  --fs-display:  64px;  /* page / hero title  — 700, -0.02em, lh 100% */
+  --fs-h1:       48px;  /* section heading    — 600, -0.02em, lh 100% */
+  --fs-h2:       40px;  /* product / article  — 600, lh 1.2 */
+  --fs-h3:       32px;  /* sub-section        — 600, lh 1.5 */
+  --fs-lead:     24px;  /* lead / card title  — 500, lh 1.5 */
+  --fs-body-lg:  20px;  /* body large / nav   — 500, lh 1.5 */
+  --fs-body:     16px;  /* body / button / input — 500, lh 1.5 */
+
+  /* weights */
+  --fw-regular:  400; /* @kind font */
+  --fw-medium:   500; /* @kind font */
+  --fw-semibold: 600; /* @kind font */
+  --fw-bold:     700; /* @kind font */
+
+  /* line-heights */
+  --lh-tight:  1;      /* @kind font */
+  --lh-snug:   1.2;    /* @kind font */
+  --lh-normal: 1.5;    /* @kind font */
+
+  /* letter-spacing */
+  --ls-display: -0.02em;  /* @kind font */
+  --ls-normal:  0;        /* @kind font */
+}
+
+/* Optional utility classes — components use tokens directly. */
+.ds-display { font-family: var(--font-display); font-weight: var(--fw-bold); font-size: var(--fs-display); line-height: var(--lh-tight); letter-spacing: var(--ls-display); }
+.ds-h1 { font-family: var(--font-sans); font-weight: var(--fw-semibold); font-size: var(--fs-h1); line-height: var(--lh-tight); letter-spacing: var(--ls-display); }
+.ds-h2 { font-family: var(--font-sans); font-weight: var(--fw-semibold); font-size: var(--fs-h2); line-height: var(--lh-snug); }
+.ds-h3 { font-family: var(--font-sans); font-weight: var(--fw-semibold); font-size: var(--fs-h3); line-height: var(--lh-normal); }
+.ds-lead { font-family: var(--font-sans); font-weight: var(--fw-medium); font-size: var(--fs-lead); line-height: var(--lh-normal); }
+.ds-body-lg { font-family: var(--font-sans); font-weight: var(--fw-medium); font-size: var(--fs-body-lg); line-height: var(--lh-normal); }
+.ds-body { font-family: var(--font-sans); font-weight: var(--fw-medium); font-size: var(--fs-body); line-height: var(--lh-normal); }

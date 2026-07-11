@@ -1,0 +1,35 @@
+/* ============================================================
+   EFFECTS — shadows, borders, glass & lava motifs
+   Base shadows/borders are exact source values. The glass
+   (crystal-clear) and lava tokens power the additive motifs.
+   ============================================================ */
+
+:root {
+  /* ---- Elevation (from source) ---- */
+  --shadow-sm:    0px 1px 2px 0px rgba(0,0,0,0.05);          /* buttons, cards */
+  --shadow-input: inset 0 0 0 1px var(--line-300), 0px 1px 2px 0px rgba(0,0,0,0.05);
+  --shadow-md:    0 8px 24px rgba(0,0,0,0.08);
+  --shadow-lg:    0 24px 60px rgba(0,0,0,0.12);
+
+  /* ---- Crystal glass ("crystal clear") ---- */
+  --glass-fill:   rgba(255,255,255,0.10);
+  --glass-fill-strong: rgba(255,255,255,0.18);
+  --glass-border: rgba(255,255,255,0.55);
+  --glass-blur:   18px; /* @kind other */
+  --glass-saturate: 160%; /* @kind other */
+  --glass-shadow: 0 8px 32px rgba(30,2,86,0.18), inset 0 1px 0 rgba(255,255,255,0.6);
+  --glass-highlight: linear-gradient(135deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.05) 40%, rgba(255,255,255,0) 60%); /* @kind other */
+
+  /* ---- Lava-lamp gradient stops ---- */
+  --lava-grad: radial-gradient(circle at 20% 30%, var(--lava-magenta), transparent 55%),
+               radial-gradient(circle at 80% 20%, var(--lava-teal), transparent 50%),
+               radial-gradient(circle at 65% 80%, var(--lava-green), transparent 55%),
+               radial-gradient(circle at 30% 75%, var(--lava-violet), transparent 55%); /* @kind other */
+
+  /* ---- Motion ---- */
+  --ease-out:   cubic-bezier(0.22, 1, 0.36, 1); /* @kind other */
+  --ease-soft:  cubic-bezier(0.4, 0, 0.2, 1); /* @kind other */
+  --dur-fast:   140ms; /* @kind other */
+  --dur:        240ms; /* @kind other */
+  --dur-slow:   480ms; /* @kind other */
+}

@@ -1,0 +1,32 @@
+/* ============================================================
+   SPACING & RADII — Portfolio Design System
+   Spacing scale from Figma Variables (xs 8 / s 24 / sm 32 / m 48).
+   Radii and page geometry transcribed from the frames.
+   ============================================================ */
+
+:root {
+  /* spacing scale (Figma variable collection) */
+  --space-xs:  8px;
+  --space-s:   24px;
+  --space-sm:  32px;
+  --space-m:   48px;
+  /* supplemental steps seen in the frames */
+  --space-4:   4px;
+  --space-12:  12px;
+  --space-16:  16px;
+  --space-40:  40px;
+  --space-64:  64px;
+  --space-80:  80px;   /* page gutter */
+
+  /* layout */
+  --page-max:    1440px;
+  --page-gutter: 80px;
+  --nav-height:  164px;
+
+  /* radii (from frames) */
+  --radius-icon:   4px;   /* icon button */
+  --radius:        8px;   /* buttons, cards, inputs */
+  --radius-lg:     12px;  /* product hero image */
+  --radius-glass:  20px;  /* crystal-glass surfaces (motif) */
+  --radius-pill:   999px;
+}
